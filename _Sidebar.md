@@ -11,7 +11,7 @@ publication_effect: none until separately synchronized to the native GitHub Wiki
 
 **Kansas Frontier Matrix**
 
-*Governed spatial evidence for Kansas. Orientation only—repository evidence and adopted authority win.*
+*Place. Time. Evidence. Explore the product, then inspect how it works.*
 
 **Portfolio tour**
 
@@ -25,20 +25,20 @@ publication_effect: none until separately synchronized to the native GitHub Wiki
 - [Getting Started](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Getting-Started) — first reading and contribution paths
 - [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) — evidence-bounded implementation snapshot
 
-**Understand the system**
+**Go deeper · system design**
 
 - [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) — operating model and trust membrane
 - [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) — responsibility roots and placement
 - [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) — cite-or-abstain, review, and correction
 - [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) — Pre-RAW through governed publication
 
-**Explore knowledge and experience**
+**Go deeper · product and trust**
 
 - [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) — Kansas knowledge lanes and cross-domain seams
 - [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) — MapLibre, Evidence Drawer, and Focus Mode
 - [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) — fail-closed public-safety posture
 
-**Build and maintain**
+**Build, verify, and contribute**
 
 - [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation) — environment, tests, and CI
 - [Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) — branches, pull requests, review, and rollback
