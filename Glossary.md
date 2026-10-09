@@ -19,11 +19,11 @@ prior_blob: 857f8b0cc26b1b02e97ea17635ff258d5934429b
 </p>
 
 <p align="center">
-  <a href="Home.md">Home</a> ·
-  <a href="Architecture.md">Architecture</a> ·
-  <a href="Governance-and-Evidence.md">Governance and evidence</a> ·
-  <a href="Data-Lifecycle.md">Data lifecycle</a> ·
-  <a href="Contributing.md">Contributing</a>
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home">Home</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture">Architecture</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence">Governance and evidence</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle">Data lifecycle</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing">Contributing</a>
 </p>
 
 KFM uses precise vocabulary because similar-looking objects can carry very different authority. This page gives concise reader-facing definitions and the distinctions needed to navigate the project safely.
@@ -416,8 +416,8 @@ The non-public transformation and quality-assurance stage where RAW inputs becom
 | [Policy](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/policy) | Admissibility, reason codes, obligations, rights, sensitivity, and release constraints |
 | [Data root](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/data/README.md) | Lifecycle and accountability materialization |
 | [Release root](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/release/README.md) | Release decisions, manifests, correction, withdrawal, and rollback |
-| [Wiki source contract](README.md) | Source-versus-native-wiki boundary and maintenance rules |
+| [Wiki source contract](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/b279457d3c7f3562e9c7a75b23a901e207402df0/docs/wiki/README.md) | Source-versus-native-wiki boundary and maintenance rules |
 
 ---
 
-[Home](Home.md) · [Architecture](Architecture.md) · [Governance and Evidence](Governance-and-Evidence.md) · [Data Lifecycle](Data-Lifecycle.md) · [Back to top](#top)
+[Home](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) · [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) · [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) · [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) · [Back to top](#top)

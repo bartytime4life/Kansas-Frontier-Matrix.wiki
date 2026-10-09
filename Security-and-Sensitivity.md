@@ -88,7 +88,7 @@ flowchart LR
 - **A merge cannot become release.** Repository review and KFM publication remain separate transitions.
 - **A client cannot become the security boundary.** Protected bytes must not be shipped and merely hidden.
 
-Read the broader trust path in [Architecture](Architecture.md) and [Governance and Evidence](Governance-and-Evidence.md).
+Read the broader trust path in [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) and [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence).
 
 [Back to top](#top)
 
@@ -395,8 +395,8 @@ The following observations are pinned to `main@dc5549980158a9df81d643e367dc9d861
 | Review proposed deny-by-default decision | [ADR-0010](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/adr/ADR-0010-deny-by-default-for-dna-rare-species-archaeology-infrastructure.md) |
 | Execute operational incident procedure | [Incident-response runbook](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/runbooks/INCIDENT_RESPONSE.md) |
 | Review release and rollback authority | [Release root](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/release) |
-| Understand evidence and release separation | [Governance and Evidence](Governance-and-Evidence.md) |
-| Understand map and AI delivery | [Map, UI, and AI](Map-UI-and-AI.md) |
+| Understand evidence and release separation | [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) |
+| Understand map and AI delivery | [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) |
 
 [Back to top](#top)
 
@@ -452,11 +452,11 @@ Reject these patterns:
 
 ### Wiki orientation
 
-- [Architecture](Architecture.md)
-- [Governance and Evidence](Governance-and-Evidence.md)
-- [Data Lifecycle](Data-Lifecycle.md)
-- [Map, UI, and AI](Map-UI-and-AI.md)
-- [Project Status](Project-Status.md)
+- [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture)
+- [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence)
+- [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle)
+- [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI)
+- [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status)
 
 [Back to top](#top)
 

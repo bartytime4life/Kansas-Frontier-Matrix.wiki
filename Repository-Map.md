@@ -196,7 +196,7 @@ Promotion, release, correction, withdrawal, rollback, and signature **decisions*
 > [!WARNING]
 > The current `data/` tree contains inherited naming and containment drift, including multiple triplet variants. Existing siblings are not templates for new work. Check [`data/README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/data/README.md), adopted rules, registries, and active migration decisions before creating a deeper path.
 
-Read [Data Lifecycle](Data-Lifecycle.md) for the stage-by-stage trust model.
+Read [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) for the stage-by-stage trust model.
 
 [Back to top](#top)
 
@@ -223,7 +223,7 @@ These lines illustrate the pattern; they do not claim every leaf exists or is re
 
 A source belongs under source-acquisition or registry responsibilities, not a new agency root. A county, watershed, or Focus Mode is compositional scope, not a root. Cross-domain work requires explicit seams rather than one lane absorbing another.
 
-Read [Domains](Domains.md) for bounded contexts and seam governance.
+Read [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) for bounded contexts and seam governance.
 
 [Back to top](#top)
 
@@ -333,7 +333,7 @@ A safe migration identifies the source, canonical target, object family, writers
 - [ ] Keep generated-receipt and human-review state accurate.
 - [ ] State rollback and do not confuse PR, merge, wiki sync, release, deployment, promotion, or publication.
 
-Continue with [Development and Validation](Development-and-Validation.md) and [Contributing](Contributing.md).
+Continue with [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation) and [Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing).
 
 [Back to top](#top)
 
@@ -347,7 +347,7 @@ Continue with [Development and Validation](Development-and-Validation.md) and [C
 - [Root README repository map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/README.md#repository-map)
 - [CONTRIBUTING placement guidance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/CONTRIBUTING.md#choose-the-owning-responsibility-root)
 
-Reader routes: [Architecture](Architecture.md) · [Data Lifecycle](Data-Lifecycle.md) · [Domains](Domains.md) · [Governance and Evidence](Governance-and-Evidence.md) · [Project Status](Project-Status.md) · [Wiki Maintenance](Wiki-Maintenance.md)
+Reader routes: [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) · [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) · [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) · [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) · [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) · [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance)
 
 > [!IMPORTANT]
 > When this page and a current canonical source disagree, use the canonical source, record the drift, and correct this page.

@@ -34,17 +34,19 @@ related:
   <img src="https://raw.githubusercontent.com/bartytime4life/Kansas-Frontier-Matrix/main/docs/brand/logo/The-Kansas-Frontier-Matrix-Seal-transparent-cropped.png" alt="Kansas Frontier Matrix seal" width="150" />
 </p>
 
+
+> **Exploring the portfolio?** Take the [visual tour](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Visual-Tour), meet [the builder](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Builder-Profile), or inspect the [engineering case studies](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Engineering-Case-Studies).
 # Map, UI, and AI
 
 <p align="center"><strong>How KFM turns released spatial evidence into a map-first, trust-visible, evidence-bounded experience.</strong></p>
 
 <p align="center">
-  <a href="Home.md">Home</a> ·
-  <a href="Architecture.md">Architecture</a> ·
-  <a href="Governance-and-Evidence.md">Governance and evidence</a> ·
-  <a href="Data-Lifecycle.md">Data lifecycle</a> ·
-  <a href="Security-and-Sensitivity.md">Security and sensitivity</a> ·
-  <a href="Glossary.md">Glossary</a>
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home">Home</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture">Architecture</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence">Governance and evidence</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle">Data lifecycle</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity">Security and sensitivity</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Glossary">Glossary</a>
 </p>
 
 KFM is **map-first**, but the browser is downstream of trust. Maps, panels, popups, timelines, stories, exports, and AI explanations make released knowledge usable; they do not create evidence, decide policy, approve release, or become sovereign truth.
@@ -135,7 +137,7 @@ The trust membrane has been bypassed when a public surface:
 - renders an answer without evidence scope, policy state, release state, or citation validation;
 - suppresses stale, corrected, withdrawn, conflicted, or unsupported state to keep the interface looking complete.
 
-Read the whole-system boundary in [Architecture](Architecture.md) and the evidence rules in [Governance and Evidence](Governance-and-Evidence.md).
+Read the whole-system boundary in [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) and the evidence rules in [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence).
 
 [Back to top](#top)
 
@@ -191,7 +193,7 @@ The repository contains real executable slices, but they do not yet compose into
 - **Deployed** would not by itself mean **released KFM truth**.
 - **An AIReceipt** is process memory, not proof, review, release, or publication.
 
-For a wider implementation snapshot, read [Project Status](Project-Status.md).
+For a wider implementation snapshot, read [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status).
 
 [Back to top](#top)
 
@@ -524,7 +526,7 @@ Map, UI, and AI features create a broad input and output surface. KFM should tre
 | DOM persistence | Remove or never insert denied/error payloads; hidden content still counts as exposure |
 | Client-only authorization | Do not rely on browser controls as the only enforcement boundary |
 
-For sensitive domains, read [Security and Sensitivity](Security-and-Sensitivity.md). For AI-specific boundaries, inspect [prompt-injection guidance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/architecture/governed-ai/PROMPT_INJECTION.md).
+For sensitive domains, read [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity). For AI-specific boundaries, inspect [prompt-injection guidance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/architecture/governed-ai/PROMPT_INJECTION.md).
 
 [Back to top](#top)
 
@@ -632,13 +634,13 @@ Use this checklist before describing a map, UI, or AI feature as operational.
 
 | Goal | Reading path |
 |---|---|
-| Understand the whole trust path | [Architecture](Architecture.md) → this page → [Governance and Evidence](Governance-and-Evidence.md) |
-| Understand current implementation | [Project Status](Project-Status.md) → [Explorer Web README](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/explorer-web/README.md) → [Governed API README](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/governed-api/README.md) |
+| Understand the whole trust path | [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) → this page → [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) |
+| Understand current implementation | [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) → [Explorer Web README](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/explorer-web/README.md) → [Governed API README](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/governed-api/README.md) |
 | Review map rendering | [MapLibre architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/architecture/maplibre.md) → [MapLibre package](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/packages/maplibre/README.md) |
 | Review evidence UI | [Evidence Drawer architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/architecture/ui/EVIDENCE_DRAWER.md) → [Drawer feature](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/apps/explorer-web/src/features/evidence_drawer) |
 | Review governed AI | [Governed AI index](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/architecture/governed-ai/README.md) → [Focus flow](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/architecture/governed-ai/FOCUS_FLOW.md) → [adapter ADR](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/adr/ADR-0019-ai-adapter-contract-and-finite-envelopes.md) |
-| Review sensitive-data posture | [Security and Sensitivity](Security-and-Sensitivity.md) → [deny-by-default ADR](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/adr/ADR-0010-deny-by-default-for-dna-rare-species-archaeology-infrastructure.md) |
-| Contribute safely | [Development and Validation](Development-and-Validation.md) → [Contributing](Contributing.md) → [Wiki Maintenance](Wiki-Maintenance.md) |
+| Review sensitive-data posture | [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) → [deny-by-default ADR](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/adr/ADR-0010-deny-by-default-for-dna-rare-species-archaeology-infrastructure.md) |
+| Contribute safely | [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation) → [Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) → [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance) |
 
 [Back to top](#top)
 
@@ -648,12 +650,12 @@ Use this checklist before describing a map, UI, or AI feature as operational.
 
 ### Wiki orientation
 
-- [Architecture](Architecture.md)
-- [Governance and Evidence](Governance-and-Evidence.md)
-- [Data Lifecycle](Data-Lifecycle.md)
-- [Project Status](Project-Status.md)
-- [Security and Sensitivity](Security-and-Sensitivity.md)
-- [Glossary](Glossary.md)
+- [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture)
+- [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence)
+- [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle)
+- [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status)
+- [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity)
+- [Glossary](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Glossary)
 
 ### Canonical or implementation-bearing repository surfaces
 
@@ -684,6 +686,6 @@ A source-only change to this page:
 - does not activate a source, release data, deploy software, publish KFM claims, or synchronize the native wiki;
 - remains reversible through the normal reviewed repository workflow.
 
-For projection and rollback procedure, read [Wiki Maintenance](Wiki-Maintenance.md).
+For projection and rollback procedure, read [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance).
 
 [Back to top](#top)

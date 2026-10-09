@@ -21,6 +21,8 @@ publication_effect: none until separately synchronized to the native GitHub Wiki
   <img src="https://raw.githubusercontent.com/bartytime4life/Kansas-Frontier-Matrix/main/docs/brand/logo/The-Kansas-Frontier-Matrix-Seal-transparent-cropped.png" alt="Kansas Frontier Matrix seal" width="150" />
 </p>
 
+
+> **October 9, 2026 portfolio checkpoint:** Start with the [current showcase](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) and [source-pinned engineering cases](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Engineering-Case-Studies). The technical inventory below retains its original dated scope; it is not a fresh audit of repository snapshot `459ffbe89292`.
 # Project Status
 
 <p align="center"><strong>An evidence-pinned view of what KFM currently contains, what has bounded executable proof, what remains held, and what has not been established.</strong></p>
@@ -178,7 +180,7 @@ GitHub returned **44 completed workflow runs** for the checkpoint revision:
 > [!WARNING]
 > **Do not summarize this checkpoint as either “CI is green” or “the project is broken.”** Forty-one runs passed, two workflows failed at named stages, and one run was skipped. The `domain-hydrology` workflow returned success after PR #2909; open pull requests may already target the remaining residue, but proposed remediation is not current `main` until merged and rechecked.
 
-See [Development and Validation](Development-and-Validation.md) for interpreting checks and the repository [Actions page](https://github.com/bartytime4life/Kansas-Frontier-Matrix/actions) for current results.
+See [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation) for interpreting checks and the repository [Actions page](https://github.com/bartytime4life/Kansas-Frontier-Matrix/actions) for current results.
 
 [Back to top](#top)
 
@@ -199,7 +201,7 @@ The current Explorer entry point renders a static shell and mounts an Evidence D
 
 This is meaningful executable trust-surface evidence. It is **not** proof of a production map, live network transport, canonical full-system payload adoption, current deployment, or public data publication.
 
-Read [Map, UI, and AI](Map-UI-and-AI.md) and the [`apps/explorer-web/` README](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/explorer-web/README.md).
+Read [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) and the [`apps/explorer-web/` README](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/explorer-web/README.md).
 
 ### Governed API
 
@@ -260,7 +262,7 @@ For each lane, verify separately:
 - release, correction, withdrawal, and rollback records; and
 - governed API, map, export, or AI consumers.
 
-Read [Domains](Domains.md), [Governance and Evidence](Governance-and-Evidence.md), and [Data Lifecycle](Data-Lifecycle.md).
+Read [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains), [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence), and [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle).
 
 ### Published-data boundary
 
@@ -333,7 +335,7 @@ Do not infer a live system from an application folder, an old deployment record,
 
 The connector response could reflect an empty wiki, an uninitialized wiki, connector limitations, or another access mismatch. An authorized operator must use the bounded synchronization workflow, record an immutable reviewed source commit, and perform remote Git readback before claiming the native page set is current.
 
-See [Wiki Maintenance](Wiki-Maintenance.md).
+See [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance).
 
 [Back to top](#top)
 

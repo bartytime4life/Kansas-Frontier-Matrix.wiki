@@ -15,7 +15,7 @@ evidence_checkpoint: main@0abdce42ea0a41f88e86b7d97df0ebd79961e37b
 
 > **Run the smallest validation set that can prove the changed boundary, include its negative cases, and report exactly what the result does—and does not—establish.**
 
-[Home](Home.md) · [Getting Started](Getting-Started.md) · [Repository Map](Repository-Map.md) · [Contributing](Contributing.md) · [Wiki Maintenance](Wiki-Maintenance.md)
+[Home](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) · [Getting Started](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Getting-Started) · [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) · [Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) · [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance)
 
 > [!IMPORTANT]
 > This page is an orientation guide. The current [`Makefile`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/Makefile), package metadata, target README, accepted ADRs, tests, workflows, and emitted artifacts control the work. A command, green check, receipt, pull request, merge, or wiki update does not by itself prove factual truth, rights clearance, security, deployment, release, promotion, or publication.
@@ -417,4 +417,4 @@ Avoid:
 
 ---
 
-[Contributing](Contributing.md) · [Wiki Maintenance](Wiki-Maintenance.md) · [Back to top](#top)
+[Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) · [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance) · [Back to top](#top)

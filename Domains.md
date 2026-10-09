@@ -28,11 +28,11 @@ publication_effect: none until separately synchronized to the native GitHub Wiki
 <p align="center"><strong>Thirteen bounded knowledge lanes · One trust spine · Explicit seams · Fail-closed sensitivity</strong></p>
 
 <p align="center">
-  <a href="Home.md">Home</a> ·
-  <a href="Architecture.md">Architecture</a> ·
-  <a href="Governance-and-Evidence.md">Evidence</a> ·
-  <a href="Data-Lifecycle.md">Lifecycle</a> ·
-  <a href="Security-and-Sensitivity.md">Safety</a>
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home">Home</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture">Architecture</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence">Evidence</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle">Lifecycle</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity">Safety</a>
 </p>
 
 KFM domains are **bounded knowledge contexts** that own domain meaning, vocabulary, identity, and interpretation rules while sharing one evidence, policy, lifecycle, release, and public-delivery spine.
@@ -274,7 +274,7 @@ Public-safe handling may require aggregation, coordinate generalization, field r
 > [!CAUTION]
 > Transform sensitive material before delivery. Client-side filters, hidden map layers, CSS, or AI instructions are not security boundaries when restricted values are already present in the payload, DOM, logs, cache, or browser state.
 
-Read [Security and Sensitivity](Security-and-Sensitivity.md) for the public-facing handling rules.
+Read [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) for the public-facing handling rules.
 
 [Back to top](#top)
 
@@ -365,12 +365,12 @@ A detailed lane page, machine register, green workflow, generated receipt, or po
 | Cross-domain seam projection | [`control_plane/cross_domain_seam_register.yaml`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/control_plane/cross_domain_seam_register.yaml) |
 | Placement model | [Domain Placement Law](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/architecture/domain-placement-law.md) |
 | Adopted placement authority | [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md) and [ADR-0029](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/adr/ADR-0029-adopt-directory-governance-standard-v2.md) |
-| Evidence and policy orientation | [Governance and Evidence](Governance-and-Evidence.md) |
-| Lifecycle orientation | [Data Lifecycle](Data-Lifecycle.md) |
-| Public safety orientation | [Security and Sensitivity](Security-and-Sensitivity.md) |
-| Map and AI boundary | [Map, UI, and AI](Map-UI-and-AI.md) |
-| Current implementation posture | [Project Status](Project-Status.md) |
+| Evidence and policy orientation | [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) |
+| Lifecycle orientation | [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) |
+| Public safety orientation | [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) |
+| Map and AI boundary | [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) |
+| Current implementation posture | [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) |
 
 ---
 
-[Home](Home.md) · [Architecture](Architecture.md) · [Governance and Evidence](Governance-and-Evidence.md) · [Data Lifecycle](Data-Lifecycle.md) · [Project Status](Project-Status.md) · [Back to top](#top)
+[Home](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) · [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) · [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) · [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) · [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) · [Back to top](#top)

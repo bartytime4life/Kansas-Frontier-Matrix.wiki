@@ -44,7 +44,7 @@ KFM is best understood as a **governed spatial evidence and publication system**
 | What is the main public shell? | `apps/explorer-web/`, consuming governed responses and released public-safe carriers |
 | What happens when support is insufficient or unsafe? | `ABSTAIN`, `DENY`, or `ERROR`—not invented certainty |
 | What makes change durable? | Deterministic identity where practical, receipts, proofs, review, correction lineage, and rollback targets |
-| Where is current implementation maturity tracked? | [Project Status](Project-Status.md), exact repository files, tests, workflows, and emitted artifacts |
+| Where is current implementation maturity tracked? | [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status), exact repository files, tests, workflows, and emitted artifacts |
 
 **Quick navigation:** [Operating model](#connected-operating-model) · [Inspectable claim](#the-inspectable-claim) · [Principles](#architecture-principles) · [Planes](#responsibility-planes) · [Trust membrane](#trust-membrane) · [Runtime path](#runtime-request-path) · [Objects](#shared-object-families) · [State separation](#state-separation) · [Current baseline](#current-bounded-implementation) · [Anti-patterns](#architecture-anti-patterns) · [References](#architecture-references)
 
@@ -81,7 +81,7 @@ flowchart LR
 - **Publication is a decision.** A file path, successful build, green check, merge, or wiki page is not a release.
 - **Correction is part of architecture.** Public carriers must be traceable to a state that can be corrected, withdrawn, superseded, rebuilt, or rolled back.
 
-Read the stage-by-stage version in [Data Lifecycle](Data-Lifecycle.md).
+Read the stage-by-stage version in [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle).
 
 [Back to top](#top)
 
@@ -159,7 +159,7 @@ The planes cooperate, but each owns a different kind of authority.
 | Store lifecycle and accountability instances | the correct governed `data/` lane |
 | Record release, correction, withdrawal, and rollback decisions | `release/` |
 
-For placement details, use [Repository Map](Repository-Map.md) and the adopted [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md).
+For placement details, use [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) and the adopted [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md).
 
 [Back to top](#top)
 
@@ -207,7 +207,7 @@ The API is not the truth store. It is the enforcement and projection boundary th
 | `DENY` | Rights, sensitivity, caller role, source terms, release state, or exposure risk blocks the request | Refuse safely without leaking protected payload or harmful precision |
 | `ERROR` | A resolver, validator, policy service, adapter, or runtime failed | Return an audit-safe failure reference; never fall back to unsafe allow |
 
-Read the reader-facing trust rules in [Governance and Evidence](Governance-and-Evidence.md), and the map/runtime boundary in [Map, UI, and AI](Map-UI-and-AI.md).
+Read the reader-facing trust rules in [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence), and the map/runtime boundary in [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI).
 
 [Back to top](#top)
 
@@ -271,7 +271,7 @@ Architecture reviews should keep these states independent:
 | Publication state | A public-safe carrier is exposed through governed delivery | The underlying claim is permanently true or immune from correction |
 | Wiki synchronization | Reviewed orientation bytes were copied to the native wiki | Canonical authority, implementation maturity, or KFM data publication |
 
-This separation is why [Project Status](Project-Status.md) reports paths, tests, workflows, releases, and deployment independently.
+This separation is why [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) reports paths, tests, workflows, releases, and deployment independently.
 
 [Back to top](#top)
 
@@ -308,7 +308,7 @@ The architecture is broader than the currently verified runtime slice. At the ev
 | Explorer Web | A Vite/TypeScript package and bounded fail-closed Evidence Drawer baseline are present with app-local unit and browser test commands | Live map rendering, live governed API integration, complete accessibility, release-backed claims, or deployment |
 | Wiki architecture source | This reviewed source path and the source-set maintenance/synchronization contract exist in the main repository | Native-wiki synchronization or publication of this revision |
 
-The safest current-state entry point is [Project Status](Project-Status.md). Re-check current `main`, open pull requests, exact-head workflows, and emitted artifacts before relying on any runtime claim.
+The safest current-state entry point is [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status). Re-check current `main`, open pull requests, exact-head workflows, and emitted artifacts before relying on any runtime claim.
 
 [Back to top](#top)
 
@@ -336,13 +336,13 @@ The safest current-state entry point is [Project Status](Project-Status.md). Re-
 
 | Reader need | Wiki path | Canonical repository depth |
 |---|---|---|
-| How material moves | [Data Lifecycle](Data-Lifecycle.md) | [`docs/doctrine/lifecycle-law.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/lifecycle-law.md) |
-| How evidence and policy work | [Governance and Evidence](Governance-and-Evidence.md) | [`docs/doctrine/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/docs/doctrine) |
-| Where files and authority belong | [Repository Map](Repository-Map.md) | [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md) |
-| How domains fit the shared spine | [Domains](Domains.md) | [`docs/domains/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/docs/domains) |
-| How map, UI, Evidence Drawer, and AI fit | [Map, UI, and AI](Map-UI-and-AI.md) | [`apps/explorer-web/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/apps/explorer-web) and [`apps/governed-api/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/apps/governed-api) |
-| What is verified now | [Project Status](Project-Status.md) | Current repository tree, pull requests, workflows, and artifacts |
-| How architecture changes are reviewed | [Contributing](Contributing.md) | [`CONTRIBUTING.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/CONTRIBUTING.md) |
+| How material moves | [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) | [`docs/doctrine/lifecycle-law.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/lifecycle-law.md) |
+| How evidence and policy work | [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) | [`docs/doctrine/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/docs/doctrine) |
+| Where files and authority belong | [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) | [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md) |
+| How domains fit the shared spine | [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) | [`docs/domains/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/docs/domains) |
+| How map, UI, Evidence Drawer, and AI fit | [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) | [`apps/explorer-web/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/apps/explorer-web) and [`apps/governed-api/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/apps/governed-api) |
+| What is verified now | [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) | Current repository tree, pull requests, workflows, and artifacts |
+| How architecture changes are reviewed | [Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) | [`CONTRIBUTING.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/CONTRIBUTING.md) |
 
 [Back to top](#top)
 
@@ -370,7 +370,7 @@ The safest current-state entry point is [Project Status](Project-Status.md). Re-
 
 **CONFIRMED for this source revision:** same-path architecture-page update; existing page identity retained; current target and referenced repository paths inspected at the evidence checkpoint.
 
-**PROPOSED:** this source revision remains review-required until merged. Native-wiki synchronization is a separate, explicit operation governed by [Wiki Maintenance](Wiki-Maintenance.md).
+**PROPOSED:** this source revision remains review-required until merged. Native-wiki synchronization is a separate, explicit operation governed by [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance).
 
 **NEEDS VERIFICATION:** current hosted checks, human review, native-wiki state, deployed services, and any implementation claim not tied to the evidence checkpoint.
 

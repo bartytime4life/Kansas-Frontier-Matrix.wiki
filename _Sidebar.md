@@ -3,7 +3,7 @@ KFM_WIKI_SOURCE
 page_id: _Sidebar
 title: Kansas Frontier Matrix Wiki Navigation
 status: PROPOSED wiki source; review required
-updated: 2026-08-14
+updated: 2026-10-09
 authority: navigation-only; canonical repository evidence and adopted KFM authority outrank this page
 source_path: docs/wiki/_Sidebar.md
 publication_effect: none until separately synchronized to the native GitHub Wiki
@@ -13,31 +13,37 @@ publication_effect: none until separately synchronized to the native GitHub Wiki
 
 *Governed spatial evidence for Kansas. Orientation only—repository evidence and adopted authority win.*
 
-**Start here**
+**Portfolio tour**
 
-- [Home](Home.md) — project purpose and public entry point
-- [Getting Started](Getting-Started.md) — first reading and contribution paths
-- [Project Status](Project-Status.md) — evidence-bounded implementation snapshot
+- [Builder profile](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Builder-Profile) — capabilities and human–AI workflow
+- [Visual tour](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Visual-Tour) — four illustrated product moments
+- [Engineering case studies](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Engineering-Case-Studies) — decisions, code, and tests
+
+**Technical reference**
+
+- [Home](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) — project purpose and public entry point
+- [Getting Started](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Getting-Started) — first reading and contribution paths
+- [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) — evidence-bounded implementation snapshot
 
 **Understand the system**
 
-- [Architecture](Architecture.md) — operating model and trust membrane
-- [Repository Map](Repository-Map.md) — responsibility roots and placement
-- [Governance and Evidence](Governance-and-Evidence.md) — cite-or-abstain, review, and correction
-- [Data Lifecycle](Data-Lifecycle.md) — Pre-RAW through governed publication
+- [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) — operating model and trust membrane
+- [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) — responsibility roots and placement
+- [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) — cite-or-abstain, review, and correction
+- [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) — Pre-RAW through governed publication
 
 **Explore knowledge and experience**
 
-- [Domains](Domains.md) — Kansas knowledge lanes and cross-domain seams
-- [Map, UI, and AI](Map-UI-and-AI.md) — MapLibre, Evidence Drawer, and Focus Mode
-- [Security and Sensitivity](Security-and-Sensitivity.md) — fail-closed public-safety posture
+- [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) — Kansas knowledge lanes and cross-domain seams
+- [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) — MapLibre, Evidence Drawer, and Focus Mode
+- [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) — fail-closed public-safety posture
 
 **Build and maintain**
 
-- [Development and Validation](Development-and-Validation.md) — environment, tests, and CI
-- [Contributing](Contributing.md) — branches, pull requests, review, and rollback
-- [Glossary](Glossary.md) — shared KFM vocabulary
-- [Wiki Maintenance](Wiki-Maintenance.md) — source, synchronization, correction, and drift
+- [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation) — environment, tests, and CI
+- [Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) — branches, pull requests, review, and rollback
+- [Glossary](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Glossary) — shared KFM vocabulary
+- [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance) — source, synchronization, correction, and drift
 
 ---
 

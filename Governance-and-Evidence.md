@@ -48,7 +48,7 @@ KFM governance is not a substitute for truth. It is the inspectable system of bo
 | What happens when source roles differ? | They remain explicit; a model, permit, forecast, observation, aggregate, and historical source are not interchangeable |
 | What makes publication governable? | Identity, evidence, validation, policy, review, provenance, integrity, proof, release, correction, and rollback remain inspectable |
 | What can AI or a map decide? | Neither decides truth, rights, sensitivity, review, or release; both remain downstream carriers |
-| Where is implementation maturity tracked? | [Project Status](Project-Status.md), exact repository files, tests, workflows, emitted artifacts, and release records |
+| Where is implementation maturity tracked? | [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status), exact repository files, tests, workflows, emitted artifacts, and release records |
 
 **Quick navigation:** [Core model](#governance-model) · [Decision axes](#do-not-collapse-decision-axes) · [Evidence chain](#evidence-chain) · [Closure](#what-evidence-closure-requires) · [Source roles](#source-role-anti-collapse) · [Authority split](#responsibility-and-authority-split) · [Policy](#policy-admissibility-and-review) · [Promotion](#promotion-proof-and-release) · [Corrections](#correction-withdrawal-and-rollback) · [Runtime](#public-runtime-and-ai-boundary) · [Current baseline](#current-bounded-implementation) · [Anti-patterns](#governance-anti-patterns) · [References](#canonical-reading)
 
@@ -85,7 +85,7 @@ flowchart LR
 - **A merge cannot become publication.** Repository review is valuable but does not by itself create KFM release state.
 - **A carrier cannot become truth.** Maps, tiles, graphs, indexes, dashboards, stories, screenshots, and generated language remain downstream.
 
-Read the full system sequence in [Architecture](Architecture.md) and the stage-by-stage lifecycle in [Data Lifecycle](Data-Lifecycle.md).
+Read the full system sequence in [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) and the stage-by-stage lifecycle in [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle).
 
 [Back to top](#top)
 
@@ -271,7 +271,7 @@ KFM keeps meaning, shape, admissibility, enforcement, accountability, and releas
 > [!WARNING]
 > A file under a plausible path does not inherit truth, rights, review, or release merely from location. A path is an authority claim, not a magic promotion mechanism.
 
-For the full placement model, read [Repository Map](Repository-Map.md) and the adopted [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md).
+For the full placement model, read [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) and the adopted [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md).
 
 [Back to top](#top)
 
@@ -439,7 +439,7 @@ AI may retrieve, compare, summarize, classify, draft, and propose bounded action
 - expose canonical stores or direct model output as the normal public path;
 - treat an `AIReceipt` as proof that the answer is true.
 
-Read the UI/runtime relationship in [Map, UI, and AI](Map-UI-and-AI.md).
+Read the UI/runtime relationship in [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI).
 
 [Back to top](#top)
 
@@ -473,7 +473,7 @@ The repository contains meaningful evidence-family structure, but the end-to-end
 - [Evidence policy boundary](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/85fa02e81d0e8ca0b746d5b659aa987b910aecd2/policy/evidence/README.md)
 - [Internal evidence-resolver candidate](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/85fa02e81d0e8ca0b746d5b659aa987b910aecd2/packages/evidence-resolver/README.md)
 - [Evidence-resolver workflow](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/85fa02e81d0e8ca0b746d5b659aa987b910aecd2/.github/workflows/evidence-resolver.yml)
-- [Project Status](Project-Status.md)
+- [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status)
 
 [Back to top](#top)
 
@@ -504,18 +504,18 @@ The repository contains meaningful evidence-family structure, but the end-to-end
 
 | Reader goal | Recommended path |
 |---|---|
-| Understand the whole trust membrane | [Architecture](Architecture.md) → this page → [Data Lifecycle](Data-Lifecycle.md) |
-| Understand current maturity | [Project Status](Project-Status.md) |
+| Understand the whole trust membrane | [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) → this page → [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) |
+| Understand current maturity | [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) |
 | Understand source and evidence doctrine | [Evidence First](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/evidence-first.md) |
 | Understand which authority wins | [Authority Ladder](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/authority-ladder.md) |
 | Inspect evidence semantics | [Evidence contracts](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/contracts/evidence) |
 | Inspect machine shape | [Evidence schemas](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/schemas/contracts/v1/evidence) |
 | Inspect admissibility posture | [Evidence policy boundary](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/policy/evidence/README.md) |
 | Inspect resolver limits | [Evidence-resolver package](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/packages/evidence-resolver/README.md) |
-| Understand sensitive-data handling | [Security and Sensitivity](Security-and-Sensitivity.md) |
+| Understand sensitive-data handling | [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) |
 | Understand correction | [Corrections First Class](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/corrections-first-class.md) |
-| Understand placement | [Repository Map](Repository-Map.md) and [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md) |
-| Correct this wiki source | [Wiki Maintenance](Wiki-Maintenance.md) |
+| Understand placement | [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) and [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md) |
+| Correct this wiki source | [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance) |
 
 [Back to top](#top)
 
@@ -565,7 +565,7 @@ This source page may explain governance, but it cannot:
 - create a release, correction, withdrawal, or rollback record;
 - synchronize or publish the native GitHub Wiki.
 
-Material changes should remain reviewable, receipt-bearing when AI-authored, and reversible. Native-wiki synchronization is a separate explicit operation governed by [Wiki Maintenance](Wiki-Maintenance.md).
+Material changes should remain reviewable, receipt-bearing when AI-authored, and reversible. Native-wiki synchronization is a separate explicit operation governed by [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance).
 
 ### Rollback
 

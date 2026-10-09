@@ -19,7 +19,7 @@ prior_blob: 39d70fff404db832caaefa0349c8a70338e68830
 
 > **Help build Kansas Frontier Matrix through focused, evidence-backed, testable, reviewable, and reversible changes.**
 
-[Home](Home.md) · [Getting Started](Getting-Started.md) · [Repository Map](Repository-Map.md) · [Development and Validation](Development-and-Validation.md) · [Security and Sensitivity](Security-and-Sensitivity.md)
+[Home](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) · [Getting Started](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Getting-Started) · [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) · [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation) · [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity)
 
 > [!IMPORTANT]
 > This page is a public orientation guide, not the contribution authority. The current repository
@@ -28,7 +28,7 @@ prior_blob: 39d70fff404db832caaefa0349c8a70338e68830
 > accepted ADRs, path-local READMEs, current contracts and schemas, applicable policy, and current repository evidence control the work.
 
 > [!NOTE]
-> Editing this source page does not update the separate native GitHub Wiki. Native-wiki synchronization remains a later, explicit, reviewed action governed by [Wiki Maintenance](Wiki-Maintenance.md).
+> Editing this source page does not update the separate native GitHub Wiki. Native-wiki synchronization remains a later, explicit, reviewed action governed by [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance).
 
 ## Current profile
 
@@ -114,7 +114,7 @@ RAW -> WORK / QUARANTINE -> PROCESSED -> CATALOG / TRIPLET -> PUBLISHED
 - **Corrections and rollback are part of the feature.** Material changes need a realistic path back and a visible way to supersede or repair released state.
 - **Unknowns remain visible.** A polished file, passing test, or plausible design must not upgrade `UNKNOWN` into fact.
 
-Read [Governance and Evidence](Governance-and-Evidence.md) and [Data Lifecycle](Data-Lifecycle.md) for the larger trust model.
+Read [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) and [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) for the larger trust model.
 
 ## Contribution flow
 
@@ -209,7 +209,7 @@ A path is chosen by **primary responsibility**, not by topic.
 
 Domain names belong inside the owning responsibility roots. Do not create parallel homes for schemas, contracts, policy, sources, registries, receipts, proofs, catalogs, releases, or published truth.
 
-Read the [Repository Map](Repository-Map.md) before creating, moving, renaming, or deleting paths. A same-path edit to an existing tracked file normally has a strong placement presumption; structural or authority-changing work requires deeper Directory Rules and ADR review.
+Read the [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) before creating, moving, renaming, or deleting paths. A same-path edit to an existing tracked file normally has a strong placement presumption; structural or authority-changing work requires deeper Directory Rules and ADR review.
 
 ## Keep trust layers separate
 
@@ -326,7 +326,7 @@ At minimum for a documentation-only change:
 git diff --check
 ```
 
-Then run repository-native documentation and targeted checks described by the affected README, [Development and Validation](Development-and-Validation.md), the root contribution guide, and the current `Makefile`.
+Then run repository-native documentation and targeted checks described by the affected README, [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation), the root contribution guide, and the current `Makefile`.
 
 For behavior-bearing work, include deterministic positive and negative cases. Typical fail-closed expectations include:
 
@@ -389,7 +389,7 @@ Reviewers should verify the **actual diff and exact head**, not only the pull-re
 
 ## Security and sensitive reports
 
-Follow [Security and Sensitivity](Security-and-Sensitivity.md) and the repository
+Follow [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) and the repository
 [`SECURITY.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/SECURITY.md).
 
 Do not place exploit details, credentials, restricted payloads, exact protected locations, private-person records, DNA/genomic material, sovereignty-restricted knowledge, private source text, or critical-infrastructure detail in a public issue, pull request, wiki page, log, fixture, screenshot, or generated receipt.
@@ -410,7 +410,7 @@ reviewable branch
   -> release, source activation, or publication decision
 ```
 
-Keep these transitions explicit. Native-wiki synchronization is also a separate public documentation mutation; follow [Wiki Maintenance](Wiki-Maintenance.md).
+Keep these transitions explicit. Native-wiki synchronization is also a separate public documentation mutation; follow [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance).
 
 ## Rollback and correction
 
@@ -454,8 +454,8 @@ Before requesting review:
 - [Workflow governance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/.github/workflows/README.md)
 - [Generated-work receipts](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/data/receipts/generated)
 - [KFM Repository Build-Out prompt v6](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/prompts/kfm-repository-build-markdown-modernization-agent.md)
-- [Wiki maintenance](Wiki-Maintenance.md)
-- [Glossary](Glossary.md)
+- [Wiki maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance)
+- [Glossary](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Glossary)
 
 ---
 

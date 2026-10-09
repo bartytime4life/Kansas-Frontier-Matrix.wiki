@@ -21,16 +21,18 @@ publication_effect: none until separately synchronized to the native GitHub Wiki
   <img src="https://raw.githubusercontent.com/bartytime4life/Kansas-Frontier-Matrix/main/docs/brand/logo/The-Kansas-Frontier-Matrix-Seal-transparent-cropped.png" alt="Kansas Frontier Matrix seal" width="150" />
 </p>
 
+
+> **Exploring the portfolio?** Take the [visual tour](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Visual-Tour), meet [the builder](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Builder-Profile), or inspect the [engineering case studies](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Engineering-Case-Studies).
 # Getting Started
 
 <p align="center"><strong>Read the system · Prove your environment · Choose a bounded change · Preserve the trust membrane</strong></p>
 
 <p align="center">
-  <a href="Home.md">Home</a> ·
-  <a href="Architecture.md">Architecture</a> ·
-  <a href="Project-Status.md">Project status</a> ·
-  <a href="Development-and-Validation.md">Validation</a> ·
-  <a href="Contributing.md">Contribute</a>
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home">Home</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture">Architecture</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status">Project status</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation">Validation</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing">Contribute</a>
 </p>
 
 This page gives new readers, reviewers, and contributors a safe path into Kansas Frontier Matrix (KFM). It separates **understanding the project**, **verifying current repository state**, **running local checks**, and **changing the repository** so that setup success is never confused with evidence, implementation maturity, release authority, or publication.
@@ -46,7 +48,7 @@ This page gives new readers, reviewers, and contributors a safe path into Kansas
 | Question | Current bounded answer |
 |---|---|
 | What should I understand first? | The inspectable-claim model, lifecycle, trust membrane, responsibility roots, domain lanes, and finite negative outcomes |
-| What is the shortest reading path? | [Home](Home.md) → [Architecture](Architecture.md) → [Data Lifecycle](Data-Lifecycle.md) → [Domains](Domains.md) |
+| What is the shortest reading path? | [Home](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) → [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) → [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) → [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) |
 | What should I verify before editing? | Current base SHA, exact target bytes, owning root, nearest README, authority documents, overlapping work, acceptance checks, and rollback |
 | How do ordinary programming layers map to KFM? | [Programming scaffold for a bounded change](#programming-scaffold-for-a-bounded-change): use existing responsibility roots instead of importing a parallel generic tree |
 | What is the Python baseline? | Python `>=3.11`, `python tools/ci/install_python_ci.py project-test`, then `make validate` and `git diff --check` |
@@ -63,32 +65,32 @@ This page gives new readers, reviewers, and contributors a safe path into Kansas
 
 | You are here to… | Recommended path | What you should leave with |
 |---|---|---|
-| Understand KFM | [Home](Home.md) → [Architecture](Architecture.md) → [Data Lifecycle](Data-Lifecycle.md) → [Domains](Domains.md) | A mental model of claims, evidence, lifecycle, domains, and public delivery |
-| Verify current maturity | [Project Status](Project-Status.md) → current [`main`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main) → [pull requests](https://github.com/bartytime4life/Kansas-Frontier-Matrix/pulls) → [Actions](https://github.com/bartytime4life/Kansas-Frontier-Matrix/actions) | A revision-bounded status assessment rather than a documentation-only impression |
-| Review governance and evidence | [Governance and Evidence](Governance-and-Evidence.md) → [Repository Map](Repository-Map.md) → [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md) | The authority, placement, evidence, policy, and correction boundaries |
-| Contribute documentation | This page → [Development and Validation](Development-and-Validation.md) → [Contributing](Contributing.md) → [Wiki Maintenance](Wiki-Maintenance.md) | A focused, receipt-bearing, reviewable source change |
-| Work on Python, contracts, schemas, or validators | [Development and Validation](Development-and-Validation.md) → target README → relevant contracts, schemas, fixtures, tests, and validator docs | The smallest executable acceptance boundary |
-| Work on the Explorer Site | [Map, UI, and AI](Map-UI-and-AI.md) → [Site README](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/site/README.md) | The current local Site install and its separate source and data boundaries |
-| Work on the governed API | [Architecture](Architecture.md) → [Governed API README](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/governed-api/README.md) | The trust-membrane and finite-response obligations |
-| Work in a domain lane | [Domains](Domains.md) → domain README → contracts/schemas/policy/tests for that lane | Bounded-context vocabulary, source-role limits, sensitivity, seams, and maturity |
-| Review sensitive material | [Security and Sensitivity](Security-and-Sensitivity.md) → [SECURITY.md](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/SECURITY.md) | A fail-closed handling and private-reporting path |
-| Learn KFM terminology | [Glossary](Glossary.md) | Shared vocabulary without treating the glossary as implementation authority |
+| Understand KFM | [Home](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) → [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) → [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) → [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) | A mental model of claims, evidence, lifecycle, domains, and public delivery |
+| Verify current maturity | [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) → current [`main`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main) → [pull requests](https://github.com/bartytime4life/Kansas-Frontier-Matrix/pulls) → [Actions](https://github.com/bartytime4life/Kansas-Frontier-Matrix/actions) | A revision-bounded status assessment rather than a documentation-only impression |
+| Review governance and evidence | [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) → [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) → [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md) | The authority, placement, evidence, policy, and correction boundaries |
+| Contribute documentation | This page → [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation) → [Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) → [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance) | A focused, receipt-bearing, reviewable source change |
+| Work on Python, contracts, schemas, or validators | [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation) → target README → relevant contracts, schemas, fixtures, tests, and validator docs | The smallest executable acceptance boundary |
+| Work on the Explorer Site | [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) → [Site README](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/site/README.md) | The current local Site install and its separate source and data boundaries |
+| Work on the governed API | [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) → [Governed API README](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/governed-api/README.md) | The trust-membrane and finite-response obligations |
+| Work in a domain lane | [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) → domain README → contracts/schemas/policy/tests for that lane | Bounded-context vocabulary, source-role limits, sensitivity, seams, and maturity |
+| Review sensitive material | [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) → [SECURITY.md](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/SECURITY.md) | A fail-closed handling and private-reporting path |
+| Learn KFM terminology | [Glossary](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Glossary) | Shared vocabulary without treating the glossary as implementation authority |
 
 ## Your first 15 minutes
 
 A useful first pass is intentionally read-only:
 
-1. Read [Home](Home.md) for the project promise and the inspectable-claim model.
-2. Read [Architecture](Architecture.md) for the source-to-public flow and trust membrane.
-3. Read [Data Lifecycle](Data-Lifecycle.md) for the governed state machine:
+1. Read [Home](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) for the project promise and the inspectable-claim model.
+2. Read [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) for the source-to-public flow and trust membrane.
+3. Read [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) for the governed state machine:
 
    ```text
    (Pre-RAW) -> RAW -> WORK / QUARANTINE -> PROCESSED -> CATALOG / TRIPLET -> PUBLISHED
    ```
 
-4. Read [Domains](Domains.md) to see why domain language is bounded while evidence, policy, lifecycle, and release infrastructure are shared.
-5. Read [Governance and Evidence](Governance-and-Evidence.md) for truth labels, evidence resolution, promotion, correction, and rollback.
-6. Read [Project Status](Project-Status.md), then verify the current repository and exact-head checks before repeating a maturity claim.
+4. Read [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) to see why domain language is bounded while evidence, policy, lifecycle, and release infrastructure are shared.
+5. Read [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) for truth labels, evidence resolution, promotion, correction, and rollback.
+6. Read [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status), then verify the current repository and exact-head checks before repeating a maturity claim.
 
 ```mermaid
 flowchart LR
@@ -403,7 +405,7 @@ Validation should follow the changed boundary:
 | Workflow/CI | Trigger and path scope, permissions, action pins, failure semantics, untrusted inputs, required-check coupling, rollback |
 | Release-adjacent | Evidence/policy/review closure, manifest integrity, correction and rollback references, explicit non-publication boundary |
 
-For a changed-area validator profile and the current command matrix, use [Development and Validation](Development-and-Validation.md). Tie every hosted conclusion to the exact final head SHA.
+For a changed-area validator profile and the current command matrix, use [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation). Tie every hosted conclusion to the exact final head SHA.
 
 ## Stop conditions
 
@@ -436,7 +438,7 @@ A safe first pull request normally follows this sequence:
 7. Inspect hosted checks on the exact head.
 8. Leave human review, readiness, merge, release, deployment, promotion, publication, and native-wiki synchronization as explicit separate states.
 
-Read [Contributing](Contributing.md) for the full pull-request contract.
+Read [Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) for the full pull-request contract.
 
 ## What setup does not prove
 
@@ -473,17 +475,17 @@ File presence is evidence of repository state. It is not a shortcut around the a
 | Next goal | Continue with |
 |---|---|
 | Plan a bounded programming change | [Programming scaffold](#programming-scaffold-for-a-bounded-change) |
-| Run and interpret checks | [Development and Validation](Development-and-Validation.md) |
-| Prepare a contribution | [Contributing](Contributing.md) |
-| Decide where a file belongs | [Repository Map](Repository-Map.md) |
-| Understand truth, policy, and promotion | [Governance and Evidence](Governance-and-Evidence.md) |
-| Work on data movement | [Data Lifecycle](Data-Lifecycle.md) |
-| Work on domains and seams | [Domains](Domains.md) |
-| Work on MapLibre, Evidence Drawer, or Focus Mode | [Map, UI, and AI](Map-UI-and-AI.md) |
-| Check current maturity | [Project Status](Project-Status.md) |
-| Maintain the wiki source packet | [Wiki Maintenance](Wiki-Maintenance.md) |
-| Look up a term | [Glossary](Glossary.md) |
+| Run and interpret checks | [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation) |
+| Prepare a contribution | [Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) |
+| Decide where a file belongs | [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) |
+| Understand truth, policy, and promotion | [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) |
+| Work on data movement | [Data Lifecycle](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) |
+| Work on domains and seams | [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) |
+| Work on MapLibre, Evidence Drawer, or Focus Mode | [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) |
+| Check current maturity | [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) |
+| Maintain the wiki source packet | [Wiki Maintenance](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance) |
+| Look up a term | [Glossary](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Glossary) |
 
 ---
 
-[Home](Home.md) · [Architecture](Architecture.md) · [Development and Validation](Development-and-Validation.md) · [Contributing](Contributing.md) · [Back to top](#top)
+[Home](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) · [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) · [Development and Validation](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation) · [Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) · [Back to top](#top)

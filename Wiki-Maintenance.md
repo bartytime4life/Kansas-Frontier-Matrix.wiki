@@ -148,46 +148,46 @@ The source packet currently contains 17 Markdown files. Sixteen are native-wiki 
 
 | Page | Native role |
 |---|---|
-| [`Home.md`](Home.md) | Public landing page |
-| [`Getting-Started.md`](Getting-Started.md) | First-time orientation |
-| [`Project-Status.md`](Project-Status.md) | Evidence-bounded project state |
+| [`Home.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) | Public landing page |
+| [`Getting-Started.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Getting-Started) | First-time orientation |
+| [`Project-Status.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) | Evidence-bounded project state |
 
 ### System and governance
 
 | Page | Native role |
 |---|---|
-| [`Architecture.md`](Architecture.md) | Connected operating model and trust membrane |
-| [`Repository-Map.md`](Repository-Map.md) | Responsibility-root navigation |
-| [`Governance-and-Evidence.md`](Governance-and-Evidence.md) | Evidence, policy, review, release, and correction |
-| [`Data-Lifecycle.md`](Data-Lifecycle.md) | RAW-to-PUBLISHED lifecycle |
+| [`Architecture.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) | Connected operating model and trust membrane |
+| [`Repository-Map.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) | Responsibility-root navigation |
+| [`Governance-and-Evidence.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) | Evidence, policy, review, release, and correction |
+| [`Data-Lifecycle.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Data-Lifecycle) | RAW-to-PUBLISHED lifecycle |
 
 ### Knowledge and experience
 
 | Page | Native role |
 |---|---|
-| [`Domains.md`](Domains.md) | Domain lanes and cross-domain seams |
-| [`Map-UI-and-AI.md`](Map-UI-and-AI.md) | MapLibre, Evidence Drawer, and governed AI |
-| [`Security-and-Sensitivity.md`](Security-and-Sensitivity.md) | Fail-closed security and harmful-precision posture |
+| [`Domains.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) | Domain lanes and cross-domain seams |
+| [`Map-UI-and-AI.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) | MapLibre, Evidence Drawer, and governed AI |
+| [`Security-and-Sensitivity.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) | Fail-closed security and harmful-precision posture |
 
 ### Build and maintain
 
 | Page | Native role |
 |---|---|
-| [`Development-and-Validation.md`](Development-and-Validation.md) | Development and verification orientation |
-| [`Contributing.md`](Contributing.md) | Contribution workflow |
-| [`Glossary.md`](Glossary.md) | Shared vocabulary |
-| [`Wiki-Maintenance.md`](Wiki-Maintenance.md) | This maintenance contract |
+| [`Development-and-Validation.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Development-and-Validation) | Development and verification orientation |
+| [`Contributing.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) | Contribution workflow |
+| [`Glossary.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Glossary) | Shared vocabulary |
+| [`Wiki-Maintenance.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Wiki-Maintenance) | This maintenance contract |
 
 ### Native special pages
 
 | Page | Native role |
 |---|---|
-| [`_Sidebar.md`](_Sidebar.md) | Global page navigation |
-| [`_Footer.md`](_Footer.md) | Authority, correction, and security reminder |
+| [`_Sidebar.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/_Sidebar) | Global page navigation |
+| [`_Footer.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/_Footer) | Authority, correction, and security reminder |
 
 ### Repository-only source contract
 
-[`README.md`](README.md) is deliberately excluded from synchronization. It governs the source packet, page inventory, editing rules, validation, and projection boundary. Publishing it as an ordinary native page would blur source governance with reader navigation.
+[`README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/b279457d3c7f3562e9c7a75b23a901e207402df0/docs/wiki/README.md) is deliberately excluded from synchronization. It governs the source packet, page inventory, editing rules, validation, and projection boundary. Publishing it as an ordinary native page would blur source governance with reader navigation.
 
 > [!CAUTION]
 > **Allowlist changes are structural documentation changes.** Adding, renaming, removing, or retiring a native page requires synchronized updates to the source packet, helper allowlist, contract test, sidebar, source README, links, receipts, and rollback plan. This page alone cannot change that set.
@@ -787,7 +787,7 @@ Avoid:
 
 Use these sources according to their responsibility:
 
-- [`docs/wiki/README.md`](README.md) — source-packet boundary, inventory, editing contract, and projection rules.
+- [`docs/wiki/README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/b279457d3c7f3562e9c7a75b23a901e207402df0/docs/wiki/README.md) — source-packet boundary, inventory, editing contract, and projection rules.
 - [`tools/docs/wiki/README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/tools/docs/wiki/README.md) — operator-tool contract and finite transport outcomes.
 - [`sync_kfm_github_wiki.ps1`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/tools/docs/wiki/sync_kfm_github_wiki.ps1) — executable synchronization behavior.
 - [`tests/ci/test_sync_kfm_github_wiki_contract.py`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/tests/ci/test_sync_kfm_github_wiki_contract.py) — source-level safety assertions.

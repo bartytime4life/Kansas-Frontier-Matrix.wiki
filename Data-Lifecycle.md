@@ -18,11 +18,11 @@ evidence_checkpoint: main@13f1a8e9bfbad807ab9131bd7c2972ed61a95918
 </p>
 
 <p align="center">
-  <a href="Home.md">Home</a> ·
-  <a href="Architecture.md">Architecture</a> ·
-  <a href="Governance-and-Evidence.md">Evidence</a> ·
-  <a href="Security-and-Sensitivity.md">Safety</a> ·
-  <a href="Project-Status.md">Project status</a>
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home">Home</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture">Architecture</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence">Evidence</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity">Safety</a> ·
+  <a href="https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status">Project status</a>
 </p>
 
 KFM's lifecycle answers three questions for every consequential artifact:
@@ -296,10 +296,10 @@ File presence, a fixture, a passing validator, a generated receipt, or a polishe
 | Release decisions | [`release/README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/release/README.md) |
 | Pipelines and source edges | [`pipelines/README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/pipelines/README.md) and [`connectors/README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/connectors/README.md) |
 | Generated process memory | [`data/receipts/generated/README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/data/receipts/generated/README.md) |
-| Public experience | [Map, UI, and AI](Map-UI-and-AI.md) and [Governance and Evidence](Governance-and-Evidence.md) |
-| Safety | [Security and Sensitivity](Security-and-Sensitivity.md) and [`SECURITY.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/SECURITY.md) |
+| Public experience | [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) and [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) |
+| Safety | [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) and [`SECURITY.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/SECURITY.md) |
 | Wiki source contract | [`docs/wiki/README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/wiki/README.md) |
 
 ---
 
-[Home](Home.md) · [Architecture](Architecture.md) · [Governance and Evidence](Governance-and-Evidence.md) · [Security and Sensitivity](Security-and-Sensitivity.md) · [Back to top](#top)
+[Home](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Home) · [Architecture](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Architecture) · [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) · [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) · [Back to top](#top)
