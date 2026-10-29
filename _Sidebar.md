@@ -3,7 +3,7 @@ KFM_WIKI_SOURCE
 page_id: _Sidebar
 title: Kansas Frontier Matrix Wiki Navigation
 status: PROPOSED wiki source; review required
-updated: 2026-10-09
+updated: 2026-10-29
 authority: navigation-only; canonical repository evidence and adopted KFM authority outrank this page
 source_path: docs/wiki/_Sidebar.md
 publication_effect: none until separately synchronized to the native GitHub Wiki
@@ -16,7 +16,7 @@ publication_effect: none until separately synchronized to the native GitHub Wiki
 **Portfolio tour**
 
 - [Builder profile](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Builder-Profile) — capabilities and human–AI workflow
-- [Visual tour](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Visual-Tour) — four illustrated product moments
+- [Visual tour](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Visual-Tour) — five recorded map views
 - [Engineering case studies](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Engineering-Case-Studies) — decisions, code, and tests
 
 **Technical reference**
@@ -35,6 +35,7 @@ publication_effect: none until separately synchronized to the native GitHub Wiki
 **Go deeper · product and trust**
 
 - [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) — Kansas knowledge lanes and cross-domain seams
+- [Scientific Methods](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Scientific-Methods) — study design, uncertainty, and proposed Kansas investigations
 - [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) — MapLibre, Evidence Drawer, and Focus Mode
 - [Security and Sensitivity](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Security-and-Sensitivity) — fail-closed public-safety posture
 

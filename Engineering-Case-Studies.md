@@ -5,7 +5,7 @@ title: Engineering case studies — decisions you can inspect
 status: source-grounded showcase; independent review pending
 updated: 2026-10-09
 authority: orientation-only; repository evidence and adopted authority outrank this page
-source_path: docs/wiki/Engineering-Case-Studies.md
+source_path: docs/wiki/engineering-case-studies.md
 publication_effect: native wiki documentation only; no data admission or release
 evidence_checkpoint: main@459ffbe892929cbe994add8665805549694740b6
 -->

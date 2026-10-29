@@ -217,7 +217,7 @@ The source packet currently contains 17 Markdown files. Sixteen are native-wiki 
 
 ### Repository-only source contract
 
-[`README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/79f61f4787ecaeb5cb26e75fe2ad8ff81dc09fee/docs/wiki/README.md) is deliberately excluded from synchronization. It governs the source packet, page inventory, editing rules, validation, and projection boundary. Publishing it as an ordinary native page would blur source governance with reader navigation.
+[`README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/3a77b5a9e3fc7325b48769ecf2af620989ae6dbe/docs/wiki/README.md) is deliberately excluded from synchronization. It governs the source packet, page inventory, editing rules, validation, and projection boundary. Publishing it as an ordinary native page would blur source governance with reader navigation.
 
 > [!CAUTION]
 > **Allowlist changes are structural documentation changes.** Adding, renaming, removing, or retiring a native page requires synchronized updates to the source packet, helper allowlist, contract test, sidebar, source README, links, receipts, and rollback plan. This page alone cannot change that set.
@@ -817,7 +817,7 @@ Avoid:
 
 Use these sources according to their responsibility:
 
-- [`docs/wiki/README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/79f61f4787ecaeb5cb26e75fe2ad8ff81dc09fee/docs/wiki/README.md) — source-packet boundary, inventory, editing contract, and projection rules.
+- [`docs/wiki/README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/3a77b5a9e3fc7325b48769ecf2af620989ae6dbe/docs/wiki/README.md) — source-packet boundary, inventory, editing contract, and projection rules.
 - [`tools/docs/wiki/README.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/tools/docs/wiki/README.md) — operator-tool contract and finite transport outcomes.
 - [`sync_kfm_github_wiki.ps1`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/tools/docs/wiki/sync_kfm_github_wiki.ps1) — executable synchronization behavior.
 - [`tests/ci/test_sync_kfm_github_wiki_contract.py`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/tests/ci/test_sync_kfm_github_wiki_contract.py) — source-level safety assertions.
