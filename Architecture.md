@@ -380,7 +380,7 @@ The safest current-state entry point is [Project Status](https://github.com/bart
 | How evidence and policy work | [Governance and Evidence](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Governance-and-Evidence) | [`docs/doctrine/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/docs/doctrine) |
 | Where files and authority belong | [Repository Map](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Repository-Map) | [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md) |
 | How domains fit the shared spine | [Domains](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Domains) | [`docs/domains/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/docs/domains) |
-| How map, UI, Evidence Drawer, and AI fit | [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) | [`apps/explorer-web/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/apps/explorer-web) and [`apps/governed-api/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/apps/governed-api) |
+| How map, UI, Evidence Drawer, and AI fit | [Map, UI, and AI](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Map-UI-and-AI) | [`apps/explorer-web/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/13f66982ef1db9dc733ed3588d42bf1b92e19e8d/apps/explorer-web) and [`apps/governed-api/`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/apps/governed-api) |
 | What is verified now | [Project Status](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Project-Status) | Current repository tree, pull requests, workflows, and artifacts |
 | How architecture changes are reviewed | [Contributing](https://github.com/bartytime4life/Kansas-Frontier-Matrix/wiki/Contributing) | [`CONTRIBUTING.md`](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/CONTRIBUTING.md) |
 
@@ -404,7 +404,7 @@ The safest current-state entry point is [Project Status](https://github.com/bart
 - [Directory Rules](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/doctrine/directory-rules.md)
 - [Accepted ADR-0029](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/adr/ADR-0029-adopt-directory-governance-standard-v2.md)
 - [Governed API app boundary](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/governed-api/README.md)
-- [Explorer Web app boundary](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/apps/explorer-web/README.md)
+- [Explorer Web app boundary](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/13f66982ef1db9dc733ed3588d42bf1b92e19e8d/apps/explorer-web/README.md)
 
 ### Evidence and maintenance
 

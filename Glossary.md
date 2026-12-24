@@ -471,7 +471,7 @@ The non-public transformation and quality-assurance stage where RAW inputs becom
 | [Policy](https://github.com/bartytime4life/Kansas-Frontier-Matrix/tree/main/policy) | Admissibility, reason codes, obligations, rights, sensitivity, and release constraints |
 | [Data root](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/data/README.md) | Lifecycle and accountability materialization |
 | [Release root](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/release/README.md) | Release decisions, manifests, correction, withdrawal, and rollback |
-| [Wiki source contract](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/3a77b5a9e3fc7325b48769ecf2af620989ae6dbe/docs/wiki/README.md) | Source-versus-native-wiki boundary and maintenance rules |
+| [Wiki source contract](https://github.com/bartytime4life/Kansas-Frontier-Matrix/blob/main/docs/wiki/README.md) | Source-versus-native-wiki boundary and maintenance rules |
 
 ---
 
